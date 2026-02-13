@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <form method = "POST" action = "/update">
+        <br>
+        <label for = "cp">Current Password: </label>
+        <input type = "password" name = "current_password" id = "cp">
+        <br>
+        <label for = "p">Password: </label>
+        <input type = "password" name = "password" id = "p">
+        <br>
+        <input type = "submit" value = "ok">
+    </form>
+{% if x == True %}
+<h1> Password wrong</h1>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1> home page </h1>
+    <form method = "POST" action = "/login">
+        <label for = "u">Username: </label>
+        <input type = "text" name = "username" id = "u">
+        <br>
+        <label for = "p">Password: </label>
+        <input type = "password" name = "password" id = "p">
+        <br>
+        <input type = "submit" value = "ok">
+    </form>
+{% endblock %}

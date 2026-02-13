@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <form method = "POST" action = "/create">
+        <label for = "n">Name: </label>
+        <input type = "text" name = "name" id = "n">
+        <br>
+        <label for = "a">Age: </label>
+        <input type = "number" name = "age" id = "a">
+        <br>
+        <label for = "u">Username: </label>
+        <input type = "text" name = "username" id = "u">
+        <br>
+        <label for = "p">Password: </label>
+        <input type = "password" name = "password" id = "p">
+        <br>
+        <input type = "submit" value = "ok">
+    </form>
+
+{% if x == True %}
+<h1> Username is already taken</h1>
+{% endif %}
+{% endblock %}

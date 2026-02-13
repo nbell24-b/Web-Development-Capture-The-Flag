@@ -1,0 +1,48 @@
+
+form{
+  font-size: 30px;
+}
+form input{
+ font-size: 40px;
+}
+
+nav ul{
+text-align: center;
+padding: 5px;
+margin: 1px;
+font-size: 35px;
+}
+nav ul li{
+display: inline;
+padding: 10px;
+background-color: white;
+}
+
+body {
+    color: white;
+    background-image: url("/static/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+table {
+  border: 1px solid;
+  border-collapse: collapse;
+  font-size: 25px;
+}
+th, td {
+  padding-top: 1px;
+  padding-bottom: 2px;
+  padding-left: 3px;
+  padding-right: 4px;
+}
+table, th, td {
+  border: 1px solid;
+}
+a{
+color: black;
+font-weight: bold;
+}
+p{
+font-size: 25px;
+}
